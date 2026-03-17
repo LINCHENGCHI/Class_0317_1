@@ -1,0 +1,14 @@
+C:\Users\Administrator\Desktop\20260317\20260317\bin\Debug\net10.0\20260317.exe
+C:\Users\Administrator\Desktop\20260317\20260317\bin\Debug\net10.0\20260317.deps.json
+C:\Users\Administrator\Desktop\20260317\20260317\bin\Debug\net10.0\20260317.runtimeconfig.json
+C:\Users\Administrator\Desktop\20260317\20260317\bin\Debug\net10.0\20260317.dll
+C:\Users\Administrator\Desktop\20260317\20260317\bin\Debug\net10.0\20260317.pdb
+C:\Users\Administrator\Desktop\20260317\20260317\obj\Debug\net10.0\20260317.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\20260317\20260317\obj\Debug\net10.0\20260317.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\20260317\20260317\obj\Debug\net10.0\20260317.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\20260317\20260317\obj\Debug\net10.0\20260317.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\20260317\20260317\obj\Debug\net10.0\20260317.dll
+C:\Users\Administrator\Desktop\20260317\20260317\obj\Debug\net10.0\refint\20260317.dll
+C:\Users\Administrator\Desktop\20260317\20260317\obj\Debug\net10.0\20260317.pdb
+C:\Users\Administrator\Desktop\20260317\20260317\obj\Debug\net10.0\20260317.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\20260317\20260317\obj\Debug\net10.0\ref\20260317.dll
